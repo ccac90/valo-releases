@@ -17,6 +17,10 @@ Va.Lo PC 프로그램 설치 파일을 배포하는 곳이에요. 소스 코드�
 
 설정 → 앱 → 설치된 앱 → **Va.Lo** → 제거.
 
+## 개인정보처리방침
+
+[Va.Lo 개인정보처리방침](privacy.html)
+
 ## 안내
 
 Va.Lo는 Riot Games가 보증하거나 후원하지 않으며, Riot Games 또는 Riot Games 자산의 제작·관리에 공식적으로 참여한 누구의 견해도 반영하지 않아요. Riot Games와 관련 자산은 Riot Games, Inc.의 상표 또는 등록 상표예요.
